@@ -45,10 +45,10 @@
         },
         "lucide": {
             "file": "lucide.bin",
-            "sha256": "b1c3d0f6ba94f3480093169a2de9d57a882b9c7debc5c96cab7dead88f114451",
-            "source": "Lucide 1.72.0 (lucide-icons/lucide@03eae6069edfc373673bd05d723491f05ba936e3)",
+            "sha256": "94c4fd7b5e7e687db0b36aa3c91725b4880af33e1ed155a2a8380780be4aed90",
+            "source": "Lucide 1.93.0 (lucide-icons/lucide@be85796d945d8cdbda1a65a811d5ed3fb1dc423f)",
             "styles": {
-                "lucide": 2052
+                "lucide": 2198
             }
         },
         "fa": {
