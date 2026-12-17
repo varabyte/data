@@ -15,7 +15,7 @@
 # version of the library and every use of the import in the file would still
 # compile afterward.
 
-# Kobweb 0.25.2: API helpers moved from `browser` to `api`
+# Kobweb 0.26.0: API helpers moved from `browser` to `api`
 com.varabyte.kobweb.browser com.varabyte.kobweb.api
   ApiFetcher api
   patch post put query
